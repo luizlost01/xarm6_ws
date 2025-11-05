@@ -1,0 +1,14 @@
+source;ros_domain_id.txt
+source;share/aruco/hook/cmake_prefix_path.ps1
+source;share/aruco/hook/cmake_prefix_path.dsv
+source;share/aruco/hook/cmake_prefix_path.sh
+source;ros_domain_id.txt
+source;share/aruco/hook/ld_library_path_lib.ps1
+source;share/aruco/hook/ld_library_path_lib.dsv
+source;share/aruco/hook/ld_library_path_lib.sh
+source;share/aruco/local_setup.bash
+source;share/aruco/local_setup.dsv
+source;share/aruco/local_setup.ps1
+source;share/aruco/local_setup.sh
+source;share/aruco/local_setup.spawn_bash_shell
+source;share/aruco/local_setup.zsh

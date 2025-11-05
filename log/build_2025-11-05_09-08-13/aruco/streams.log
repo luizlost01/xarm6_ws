@@ -1,0 +1,90 @@
+[0.027s] Invoking command in '/home/insider/xarm6_ws/build/aruco': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insider/manipulator_ws/install/fbot_arm:/home/insider/xarm6_ws/install/uf_ros_lib:/home/insider/interbotix_ws/install/interbotix_xs_modules:/home/insider/interbotix_ws/install/interbotix_perception_modules:/home/insider/interbotix_ws/install/interbotix_common_modules:/opt/ros/humble /usr/bin/cmake /home/insider/xarm6_ws/src/aruco_ros/aruco -DCMAKE_INSTALL_PREFIX=/home/insider/xarm6_ws/install/aruco
+[0.353s] -- The C compiler identification is GNU 11.4.0
+[0.586s] -- The CXX compiler identification is GNU 11.4.0
+[0.619s] -- Detecting C compiler ABI info
+[0.743s] -- Detecting C compiler ABI info - done
+[0.752s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.753s] -- Detecting C compile features
+[0.756s] -- Detecting C compile features - done
+[0.762s] -- Detecting CXX compiler ABI info
+[0.925s] -- Detecting CXX compiler ABI info - done
+[0.941s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.944s] -- Detecting CXX compile features
+[0.944s] -- Detecting CXX compile features - done
+[1.034s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.553s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.902s] -- Found OpenCV: /usr (found suitable version "4.5.4", minimum required is "4.2.0") 
+[2.029s] -- Configuring done
+[2.041s] -- Generating done
+[2.045s] -- Build files have been written to: /home/insider/xarm6_ws/build/aruco
+[2.053s] Invoked command in '/home/insider/xarm6_ws/build/aruco' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insider/manipulator_ws/install/fbot_arm:/home/insider/xarm6_ws/install/uf_ros_lib:/home/insider/interbotix_ws/install/interbotix_xs_modules:/home/insider/interbotix_ws/install/interbotix_perception_modules:/home/insider/interbotix_ws/install/interbotix_common_modules:/opt/ros/humble ROS_DOMAIN_ID=221 /usr/bin/cmake /home/insider/xarm6_ws/src/aruco_ros/aruco -DCMAKE_INSTALL_PREFIX=/home/insider/xarm6_ws/install/aruco
+[2.057s] Invoking command in '/home/insider/xarm6_ws/build/aruco': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insider/manipulator_ws/install/fbot_arm:/home/insider/xarm6_ws/install/uf_ros_lib:/home/insider/interbotix_ws/install/interbotix_xs_modules:/home/insider/interbotix_ws/install/interbotix_perception_modules:/home/insider/interbotix_ws/install/interbotix_common_modules:/opt/ros/humble ROS_DOMAIN_ID=221 /usr/bin/cmake --build /home/insider/xarm6_ws/build/aruco -- -j4 -l4
+[2.138s] [  5%] [32mBuilding CXX object CMakeFiles/aruco.dir/src/aruco/cvdrawingutils.cpp.o[0m
+[2.147s] [ 11%] [32mBuilding CXX object CMakeFiles/aruco.dir/src/aruco/debug.cpp.o[0m
+[2.150s] [ 16%] [32mBuilding CXX object CMakeFiles/aruco.dir/src/aruco/cameraparameters.cpp.o[0m
+[2.150s] [ 22%] [32mBuilding CXX object CMakeFiles/aruco.dir/src/aruco/dictionary_based.cpp.o[0m
+[3.150s] [ 27%] [32mBuilding CXX object CMakeFiles/aruco.dir/src/aruco/dictionary.cpp.o[0m
+[4.038s] [ 33%] [32mBuilding CXX object CMakeFiles/aruco.dir/src/aruco/fractaldetector.cpp.o[0m
+[4.283s] [ 38%] [32mBuilding CXX object CMakeFiles/aruco.dir/src/aruco/ippe.cpp.o[0m
+[4.967s] [ 44%] [32mBuilding CXX object CMakeFiles/aruco.dir/src/aruco/marker.cpp.o[0m
+[6.049s] [ 50%] [32mBuilding CXX object CMakeFiles/aruco.dir/src/aruco/markerdetector_impl.cpp.o[0m
+[7.701s] [ 55%] [32mBuilding CXX object CMakeFiles/aruco.dir/src/aruco/markerdetector.cpp.o[0m
+[7.915s] [ 61%] [32mBuilding CXX object CMakeFiles/aruco.dir/src/aruco/markerlabeler.cpp.o[0m
+[9.327s] [ 66%] [32mBuilding CXX object CMakeFiles/aruco.dir/src/aruco/markermap.cpp.o[0m
+[10.961s] [ 72%] [32mBuilding CXX object CMakeFiles/aruco.dir/src/aruco/posetracker.cpp.o[0m
+[11.072s] [ 77%] [32mBuilding CXX object CMakeFiles/aruco.dir/src/aruco/fractallabelers/fractallabeler.cpp.o[0m
+[15.030s] [ 83%] [32mBuilding CXX object CMakeFiles/aruco.dir/src/aruco/fractallabelers/fractalmarker.cpp.o[0m
+[24.687s] [ 88%] [32mBuilding CXX object CMakeFiles/aruco.dir/src/aruco/fractallabelers/fractalposetracker.cpp.o[0m
+[27.638s] [ 94%] [32mBuilding CXX object CMakeFiles/aruco.dir/src/aruco/fractallabelers/fractalmarkerset.cpp.o[0m
+[29.106s] [100%] [32m[1mLinking CXX shared library libaruco.so[0m
+[29.870s] [100%] Built target aruco
+[29.887s] Invoked command in '/home/insider/xarm6_ws/build/aruco' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insider/manipulator_ws/install/fbot_arm:/home/insider/xarm6_ws/install/uf_ros_lib:/home/insider/interbotix_ws/install/interbotix_xs_modules:/home/insider/interbotix_ws/install/interbotix_perception_modules:/home/insider/interbotix_ws/install/interbotix_common_modules:/opt/ros/humble ROS_DOMAIN_ID=221 /usr/bin/cmake --build /home/insider/xarm6_ws/build/aruco -- -j4 -l4
+[29.888s] Invoking command in '/home/insider/xarm6_ws/build/aruco': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insider/manipulator_ws/install/fbot_arm:/home/insider/xarm6_ws/install/uf_ros_lib:/home/insider/interbotix_ws/install/interbotix_xs_modules:/home/insider/interbotix_ws/install/interbotix_perception_modules:/home/insider/interbotix_ws/install/interbotix_common_modules:/opt/ros/humble ROS_DOMAIN_ID=221 /usr/bin/cmake --install /home/insider/xarm6_ws/build/aruco
+[29.897s] -- Install configuration: ""
+[29.898s] -- Installing: /home/insider/xarm6_ws/install/aruco/lib/libaruco.so
+[29.907s] -- Installing: /home/insider/xarm6_ws/install/aruco/include
+[29.907s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco
+[29.907s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco/posetracker.h
+[29.908s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco/picoflann.h
+[29.908s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco/ippe.h
+[29.908s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco/marker.h
+[29.908s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco/markerdetector_impl.h
+[29.908s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco/timers.h
+[29.909s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco/dictionary.h
+[29.909s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco/debug.h
+[29.909s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco/aruco_cvversioning.h
+[29.909s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco/fractallabelers
+[29.909s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco/fractallabelers/fractalmarker.h
+[29.909s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco/fractallabelers/fractalposetracker.h
+[29.909s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco/fractallabelers/fractallabeler.h
+[29.909s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco/fractallabelers/fractalmarkerset.h
+[29.910s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco/aruco_export.h
+[29.911s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco/markermap.h
+[29.911s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco/cameraparameters.h
+[29.911s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco/markerlabeler.h
+[29.911s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco/aruco.h
+[29.911s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco/fractaldetector.h
+[29.911s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco/dictionary_based.h
+[29.911s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco/markerdetector.h
+[29.912s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco/levmarq.h
+[29.912s] -- Installing: /home/insider/xarm6_ws/install/aruco/include/aruco/cvdrawingutils.h
+[29.912s] -- Installing: /home/insider/xarm6_ws/install/aruco/share/aruco/environment/library_path.sh
+[29.912s] -- Installing: /home/insider/xarm6_ws/install/aruco/share/aruco/environment/library_path.dsv
+[29.912s] -- Installing: /home/insider/xarm6_ws/install/aruco/share/ament_index/resource_index/package_run_dependencies/aruco
+[29.912s] -- Installing: /home/insider/xarm6_ws/install/aruco/share/ament_index/resource_index/parent_prefix_path/aruco
+[29.912s] -- Installing: /home/insider/xarm6_ws/install/aruco/share/aruco/environment/ament_prefix_path.sh
+[29.912s] -- Installing: /home/insider/xarm6_ws/install/aruco/share/aruco/environment/ament_prefix_path.dsv
+[29.912s] -- Installing: /home/insider/xarm6_ws/install/aruco/share/aruco/environment/path.sh
+[29.912s] -- Installing: /home/insider/xarm6_ws/install/aruco/share/aruco/environment/path.dsv
+[29.912s] -- Installing: /home/insider/xarm6_ws/install/aruco/share/aruco/local_setup.bash
+[29.912s] -- Installing: /home/insider/xarm6_ws/install/aruco/share/aruco/local_setup.sh
+[29.912s] -- Installing: /home/insider/xarm6_ws/install/aruco/share/aruco/local_setup.zsh
+[29.912s] -- Installing: /home/insider/xarm6_ws/install/aruco/share/aruco/local_setup.dsv
+[29.912s] -- Installing: /home/insider/xarm6_ws/install/aruco/share/aruco/package.dsv
+[29.912s] -- Installing: /home/insider/xarm6_ws/install/aruco/share/ament_index/resource_index/packages/aruco
+[29.912s] -- Installing: /home/insider/xarm6_ws/install/aruco/share/aruco/cmake/ament_cmake_export_include_directories-extras.cmake
+[29.912s] -- Installing: /home/insider/xarm6_ws/install/aruco/share/aruco/cmake/ament_cmake_export_libraries-extras.cmake
+[29.912s] -- Installing: /home/insider/xarm6_ws/install/aruco/share/aruco/cmake/arucoConfig.cmake
+[29.912s] -- Installing: /home/insider/xarm6_ws/install/aruco/share/aruco/cmake/arucoConfig-version.cmake
+[29.912s] -- Installing: /home/insider/xarm6_ws/install/aruco/share/aruco/package.xml
+[29.914s] Invoked command in '/home/insider/xarm6_ws/build/aruco' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insider/manipulator_ws/install/fbot_arm:/home/insider/xarm6_ws/install/uf_ros_lib:/home/insider/interbotix_ws/install/interbotix_xs_modules:/home/insider/interbotix_ws/install/interbotix_perception_modules:/home/insider/interbotix_ws/install/interbotix_common_modules:/opt/ros/humble ROS_DOMAIN_ID=221 /usr/bin/cmake --install /home/insider/xarm6_ws/build/aruco

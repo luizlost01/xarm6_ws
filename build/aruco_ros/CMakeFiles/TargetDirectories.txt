@@ -1,0 +1,13 @@
+/home/insider/xarm6_ws/build/aruco_ros/CMakeFiles/uninstall.dir
+/home/insider/xarm6_ws/build/aruco_ros/CMakeFiles/aruco_ros_uninstall.dir
+/home/insider/xarm6_ws/build/aruco_ros/CMakeFiles/aruco_ros_utils.dir
+/home/insider/xarm6_ws/build/aruco_ros/CMakeFiles/single.dir
+/home/insider/xarm6_ws/build/aruco_ros/CMakeFiles/double.dir
+/home/insider/xarm6_ws/build/aruco_ros/CMakeFiles/marker_publisher.dir
+/home/insider/xarm6_ws/build/aruco_ros/CMakeFiles/test.dir
+/home/insider/xarm6_ws/build/aruco_ros/CMakeFiles/edit_cache.dir
+/home/insider/xarm6_ws/build/aruco_ros/CMakeFiles/rebuild_cache.dir
+/home/insider/xarm6_ws/build/aruco_ros/CMakeFiles/list_install_components.dir
+/home/insider/xarm6_ws/build/aruco_ros/CMakeFiles/install.dir
+/home/insider/xarm6_ws/build/aruco_ros/CMakeFiles/install/local.dir
+/home/insider/xarm6_ws/build/aruco_ros/CMakeFiles/install/strip.dir

@@ -1,0 +1,20 @@
+[1.371s] Invoking command in '/home/insider/xarm6_ws/src/xarm_ros2/uf_ros_lib': PYTHONPATH=/home/insider/xarm6_ws/build/uf_ros_lib/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/insider/xarm6_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} ROS_DOMAIN_ID=96 /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/uf_ros_lib build --build-base /home/insider/xarm6_ws/build/uf_ros_lib/build install --record /home/insider/xarm6_ws/build/uf_ros_lib/install.log --single-version-externally-managed install_data
+[1.824s] running egg_info
+[1.825s] writing ../../../build/uf_ros_lib/uf_ros_lib.egg-info/PKG-INFO
+[1.827s] writing dependency_links to ../../../build/uf_ros_lib/uf_ros_lib.egg-info/dependency_links.txt
+[1.831s] writing entry points to ../../../build/uf_ros_lib/uf_ros_lib.egg-info/entry_points.txt
+[1.831s] writing requirements to ../../../build/uf_ros_lib/uf_ros_lib.egg-info/requires.txt
+[1.831s] writing top-level names to ../../../build/uf_ros_lib/uf_ros_lib.egg-info/top_level.txt
+[1.839s] reading manifest file '../../../build/uf_ros_lib/uf_ros_lib.egg-info/SOURCES.txt'
+[1.845s] writing manifest file '../../../build/uf_ros_lib/uf_ros_lib.egg-info/SOURCES.txt'
+[1.845s] running build
+[1.845s] running build_py
+[1.847s] running install
+[1.848s] running install_lib
+[1.855s] running install_data
+[1.859s] running install_egg_info
+[1.859s] removing '/home/insider/xarm6_ws/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib-0.0.0-py3.10.egg-info' (and everything under it)
+[1.862s] Copying ../../../build/uf_ros_lib/uf_ros_lib.egg-info to /home/insider/xarm6_ws/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib-0.0.0-py3.10.egg-info
+[1.867s] running install_scripts
+[1.904s] writing list of installed files to '/home/insider/xarm6_ws/build/uf_ros_lib/install.log'
+[1.945s] Invoked command in '/home/insider/xarm6_ws/src/xarm_ros2/uf_ros_lib' returned '0': PYTHONPATH=/home/insider/xarm6_ws/build/uf_ros_lib/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/insider/xarm6_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} ROS_DOMAIN_ID=96 /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/uf_ros_lib build --build-base /home/insider/xarm6_ws/build/uf_ros_lib/build install --record /home/insider/xarm6_ws/build/uf_ros_lib/install.log --single-version-externally-managed install_data

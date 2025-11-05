@@ -1,0 +1,261 @@
+[0.051s] Invoking command in '/home/insider/xarm6_ws/build/aruco_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insider/manipulator_ws/install/fbot_arm:/home/insider/xarm6_ws/install/uf_ros_lib:/home/insider/interbotix_ws/install/interbotix_xs_modules:/home/insider/interbotix_ws/install/interbotix_perception_modules:/home/insider/interbotix_ws/install/interbotix_common_modules:/opt/ros/humble /usr/bin/cmake /home/insider/xarm6_ws/src/aruco_ros/aruco_msgs -DCMAKE_INSTALL_PREFIX=/home/insider/xarm6_ws/install/aruco_msgs
+[0.217s] -- The C compiler identification is GNU 11.4.0
+[0.344s] -- The CXX compiler identification is GNU 11.4.0
+[0.372s] -- Detecting C compiler ABI info
+[0.501s] -- Detecting C compiler ABI info - done
+[0.511s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.513s] -- Detecting C compile features
+[0.515s] -- Detecting C compile features - done
+[0.523s] -- Detecting CXX compiler ABI info
+[0.709s] -- Detecting CXX compiler ABI info - done
+[0.722s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.722s] -- Detecting CXX compile features
+[0.724s] -- Detecting CXX compile features - done
+[0.741s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.046s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.283s] -- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)
+[1.387s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.409s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.460s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.520s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.616s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.731s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.775s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[2.768s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[4.021s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.562s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.636s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[4.658s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[4.755s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[4.755s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[4.755s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[4.756s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[4.815s] -- Found PythonExtra: .so  
+[5.064s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[5.303s] -- Added test 'copyright' to check source files copyright and LICENSE
+[5.325s] -- Added test 'lint_cmake' to check CMake code style
+[5.332s] -- Added test 'xmllint' to check XML markup files
+[5.347s] -- Configuring done
+[5.551s] -- Generating done
+[5.620s] -- Build files have been written to: /home/insider/xarm6_ws/build/aruco_msgs
+[5.680s] Invoked command in '/home/insider/xarm6_ws/build/aruco_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insider/manipulator_ws/install/fbot_arm:/home/insider/xarm6_ws/install/uf_ros_lib:/home/insider/interbotix_ws/install/interbotix_xs_modules:/home/insider/interbotix_ws/install/interbotix_perception_modules:/home/insider/interbotix_ws/install/interbotix_common_modules:/opt/ros/humble ROS_DOMAIN_ID=215 /usr/bin/cmake /home/insider/xarm6_ws/src/aruco_ros/aruco_msgs -DCMAKE_INSTALL_PREFIX=/home/insider/xarm6_ws/install/aruco_msgs
+[5.680s] Invoking command in '/home/insider/xarm6_ws/build/aruco_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insider/manipulator_ws/install/fbot_arm:/home/insider/xarm6_ws/install/uf_ros_lib:/home/insider/interbotix_ws/install/interbotix_xs_modules:/home/insider/interbotix_ws/install/interbotix_perception_modules:/home/insider/interbotix_ws/install/interbotix_common_modules:/opt/ros/humble ROS_DOMAIN_ID=215 /usr/bin/cmake --build /home/insider/xarm6_ws/build/aruco_msgs -- -j4 -l4
+[5.792s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[5.826s] [  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[5.885s] [  5%] Built target ament_cmake_python_copy_aruco_msgs
+[7.320s] running egg_info
+[7.320s] creating aruco_msgs.egg-info
+[7.321s] writing aruco_msgs.egg-info/PKG-INFO
+[7.322s] writing dependency_links to aruco_msgs.egg-info/dependency_links.txt
+[7.322s] writing top-level names to aruco_msgs.egg-info/top_level.txt
+[7.322s] writing manifest file 'aruco_msgs.egg-info/SOURCES.txt'
+[7.333s] reading manifest file 'aruco_msgs.egg-info/SOURCES.txt'
+[7.343s] writing manifest file 'aruco_msgs.egg-info/SOURCES.txt'
+[7.462s] [  5%] Built target ament_cmake_python_build_aruco_msgs_egg
+[7.574s] [  7%] [32mBuilding C object CMakeFiles/aruco_msgs__rosidl_generator_c.dir/rosidl_generator_c/aruco_msgs/msg/detail/marker__functions.c.o[0m
+[7.615s] [ 10%] [32mBuilding C object CMakeFiles/aruco_msgs__rosidl_generator_c.dir/rosidl_generator_c/aruco_msgs/msg/detail/marker_array__functions.c.o[0m
+[7.629s] [ 10%] Built target aruco_msgs__cpp
+[7.671s] [ 12%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[7.683s] [ 15%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[7.768s] [ 17%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[7.896s] [ 20%] [32m[1mLinking C shared library libaruco_msgs__rosidl_generator_c.so[0m
+[8.152s] [ 20%] Built target aruco_msgs__rosidl_generator_c
+[8.196s] [ 23%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[8.910s] [ 25%] [32mBuilding CXX object CMakeFiles/aruco_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/aruco_msgs/msg/marker__type_support.cpp.o[0m
+[9.072s] [ 28%] [32mBuilding CXX object CMakeFiles/aruco_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/aruco_msgs/msg/detail/marker__type_support.cpp.o[0m
+[9.284s] [ 30%] [32mBuilding CXX object CMakeFiles/aruco_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/aruco_msgs/msg/detail/dds_fastrtps/marker__type_support.cpp.o[0m
+[9.994s] [ 33%] [32mBuilding CXX object CMakeFiles/aruco_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/aruco_msgs/msg/detail/marker__type_support_c.cpp.o[0m
+[10.003s] [ 35%] [32mBuilding CXX object CMakeFiles/aruco_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/aruco_msgs/msg/marker_array__type_support.cpp.o[0m
+[11.615s] [ 38%] [32mBuilding CXX object CMakeFiles/aruco_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/aruco_msgs/msg/detail/marker_array__type_support.cpp.o[0m
+[12.223s] [ 41%] [32m[1mLinking CXX shared library libaruco_msgs__rosidl_typesupport_cpp.so[0m
+[12.374s] [ 41%] Built target aruco_msgs__rosidl_typesupport_cpp
+[12.403s] [ 43%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[12.638s] [ 46%] [32mBuilding CXX object CMakeFiles/aruco_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/aruco_msgs/msg/detail/marker_array__type_support_c.cpp.o[0m
+[12.819s] [ 48%] [32mBuilding CXX object CMakeFiles/aruco_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/aruco_msgs/msg/detail/dds_fastrtps/marker_array__type_support.cpp.o[0m
+[14.310s] [ 51%] [32m[1mLinking CXX shared library libaruco_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[14.597s] [ 51%] Built target aruco_msgs__rosidl_typesupport_fastrtps_c
+[14.635s] [ 53%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[14.694s] [ 56%] [32mBuilding C object CMakeFiles/aruco_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/aruco_msgs/msg/detail/marker__type_support.c.o[0m
+[14.901s] [ 58%] [32mBuilding C object CMakeFiles/aruco_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/aruco_msgs/msg/detail/marker_array__type_support.c.o[0m
+[15.017s] [ 61%] [32m[1mLinking C shared library libaruco_msgs__rosidl_typesupport_introspection_c.so[0m
+[15.071s] [ 64%] [32m[1mLinking CXX shared library libaruco_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[15.158s] [ 64%] Built target aruco_msgs__rosidl_typesupport_introspection_c
+[15.178s] [ 66%] [32m[1mLinking CXX shared library libaruco_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[15.371s] [ 66%] Built target aruco_msgs__rosidl_typesupport_introspection_cpp
+[15.489s] [ 69%] [32mBuilding CXX object CMakeFiles/aruco_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/aruco_msgs/msg/marker__type_support.cpp.o[0m
+[15.586s] [ 71%] [32mBuilding CXX object CMakeFiles/aruco_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/aruco_msgs/msg/marker_array__type_support.cpp.o[0m
+[15.612s] [ 71%] Built target aruco_msgs__rosidl_typesupport_fastrtps_cpp
+[15.690s] [ 74%] [32m[1mLinking CXX shared library libaruco_msgs__rosidl_typesupport_c.so[0m
+[15.852s] [ 74%] Built target aruco_msgs__rosidl_typesupport_c
+[15.901s] [ 74%] Built target aruco_msgs
+[15.938s] [ 76%] [34m[1mGenerating Python code for ROS interfaces[0m
+[17.259s] [ 76%] Built target aruco_msgs__py
+[17.323s] [ 79%] [32mBuilding C object CMakeFiles/aruco_msgs__rosidl_generator_py.dir/rosidl_generator_py/aruco_msgs/msg/_marker_s.c.o[0m
+[17.641s] [ 82%] [32mBuilding C object CMakeFiles/aruco_msgs__rosidl_generator_py.dir/rosidl_generator_py/aruco_msgs/msg/_marker_array_s.c.o[0m
+[17.946s] [ 84%] [32m[1mLinking C shared library rosidl_generator_py/aruco_msgs/libaruco_msgs__rosidl_generator_py.so[0m
+[18.101s] [ 84%] Built target aruco_msgs__rosidl_generator_py
+[18.173s] [ 87%] [32mBuilding C object CMakeFiles/aruco_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/aruco_msgs/_aruco_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[18.467s] [ 89%] [32m[1mLinking C shared library rosidl_generator_py/aruco_msgs/aruco_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[18.589s] [ 89%] Built target aruco_msgs__rosidl_typesupport_fastrtps_c__pyext
+[18.625s] [ 92%] [32mBuilding C object CMakeFiles/aruco_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/aruco_msgs/_aruco_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[18.791s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/aruco_msgs/aruco_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[18.907s] [ 94%] Built target aruco_msgs__rosidl_typesupport_c__pyext
+[18.959s] [ 97%] [32mBuilding C object CMakeFiles/aruco_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/aruco_msgs/_aruco_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[19.084s] [100%] [32m[1mLinking C shared library rosidl_generator_py/aruco_msgs/aruco_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[19.206s] [100%] Built target aruco_msgs__rosidl_typesupport_introspection_c__pyext
+[19.247s] Invoked command in '/home/insider/xarm6_ws/build/aruco_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insider/manipulator_ws/install/fbot_arm:/home/insider/xarm6_ws/install/uf_ros_lib:/home/insider/interbotix_ws/install/interbotix_xs_modules:/home/insider/interbotix_ws/install/interbotix_perception_modules:/home/insider/interbotix_ws/install/interbotix_common_modules:/opt/ros/humble ROS_DOMAIN_ID=215 /usr/bin/cmake --build /home/insider/xarm6_ws/build/aruco_msgs -- -j4 -l4
+[19.247s] Invoking command in '/home/insider/xarm6_ws/build/aruco_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insider/manipulator_ws/install/fbot_arm:/home/insider/xarm6_ws/install/uf_ros_lib:/home/insider/interbotix_ws/install/interbotix_xs_modules:/home/insider/interbotix_ws/install/interbotix_perception_modules:/home/insider/interbotix_ws/install/interbotix_common_modules:/opt/ros/humble ROS_DOMAIN_ID=215 /usr/bin/cmake --install /home/insider/xarm6_ws/build/aruco_msgs
+[19.274s] -- Install configuration: ""
+[19.274s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/ament_index/resource_index/rosidl_interfaces/aruco_msgs
+[19.274s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs
+[19.275s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg
+[19.275s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/marker.h
+[19.275s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/rosidl_generator_c__visibility_control.h
+[19.276s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/marker_array.h
+[19.276s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail
+[19.279s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__functions.h
+[19.283s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__struct.h
+[19.283s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__type_support.h
+[19.283s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__functions.c
+[19.283s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__functions.c
+[19.284s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__struct.h
+[19.284s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__type_support.h
+[19.284s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__functions.h
+[19.284s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/environment/library_path.sh
+[19.284s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/environment/library_path.dsv
+[19.284s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/lib/libaruco_msgs__rosidl_generator_c.so
+[19.284s] -- Set runtime path of "/home/insider/xarm6_ws/install/aruco_msgs/lib/libaruco_msgs__rosidl_generator_c.so" to ""
+[19.284s] -- Up-to-date: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs
+[19.284s] -- Up-to-date: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg
+[19.285s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[19.285s] -- Up-to-date: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail
+[19.285s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__rosidl_typesupport_fastrtps_c.h
+[19.286s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__rosidl_typesupport_fastrtps_c.h
+[19.287s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/lib/libaruco_msgs__rosidl_typesupport_fastrtps_c.so
+[19.287s] -- Set runtime path of "/home/insider/xarm6_ws/install/aruco_msgs/lib/libaruco_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[19.288s] -- Up-to-date: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs
+[19.289s] -- Up-to-date: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg
+[19.289s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/marker_array.hpp
+[19.289s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/marker.hpp
+[19.289s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[19.289s] -- Up-to-date: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail
+[19.291s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__traits.hpp
+[19.291s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__traits.hpp
+[19.291s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__struct.hpp
+[19.291s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__type_support.hpp
+[19.291s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__type_support.hpp
+[19.291s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__struct.hpp
+[19.292s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__builder.hpp
+[19.292s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__builder.hpp
+[19.296s] -- Up-to-date: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs
+[19.296s] -- Up-to-date: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg
+[19.297s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[19.297s] -- Up-to-date: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail
+[19.298s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__rosidl_typesupport_fastrtps_cpp.hpp
+[19.298s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__rosidl_typesupport_fastrtps_cpp.hpp
+[19.298s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/dds_fastrtps
+[19.299s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/lib/libaruco_msgs__rosidl_typesupport_fastrtps_cpp.so
+[19.299s] -- Set runtime path of "/home/insider/xarm6_ws/install/aruco_msgs/lib/libaruco_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[19.299s] -- Up-to-date: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs
+[19.299s] -- Up-to-date: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg
+[19.299s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[19.299s] -- Up-to-date: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail
+[19.300s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__rosidl_typesupport_introspection_c.h
+[19.300s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__type_support.c
+[19.301s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__type_support.c
+[19.302s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__rosidl_typesupport_introspection_c.h
+[19.304s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/lib/libaruco_msgs__rosidl_typesupport_introspection_c.so
+[19.304s] -- Set runtime path of "/home/insider/xarm6_ws/install/aruco_msgs/lib/libaruco_msgs__rosidl_typesupport_introspection_c.so" to ""
+[19.304s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/lib/libaruco_msgs__rosidl_typesupport_c.so
+[19.304s] -- Set runtime path of "/home/insider/xarm6_ws/install/aruco_msgs/lib/libaruco_msgs__rosidl_typesupport_c.so" to ""
+[19.306s] -- Up-to-date: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs
+[19.307s] -- Up-to-date: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg
+[19.307s] -- Up-to-date: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail
+[19.307s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__type_support.cpp
+[19.307s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__type_support.cpp
+[19.307s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__rosidl_typesupport_introspection_cpp.hpp
+[19.307s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__rosidl_typesupport_introspection_cpp.hpp
+[19.307s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/lib/libaruco_msgs__rosidl_typesupport_introspection_cpp.so
+[19.308s] -- Set runtime path of "/home/insider/xarm6_ws/install/aruco_msgs/lib/libaruco_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[19.308s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/lib/libaruco_msgs__rosidl_typesupport_cpp.so
+[19.310s] -- Set runtime path of "/home/insider/xarm6_ws/install/aruco_msgs/lib/libaruco_msgs__rosidl_typesupport_cpp.so" to ""
+[19.310s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/environment/pythonpath.sh
+[19.311s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/environment/pythonpath.dsv
+[19.311s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs-5.0.5-py3.10.egg-info
+[19.315s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs-5.0.5-py3.10.egg-info/dependency_links.txt
+[19.315s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs-5.0.5-py3.10.egg-info/SOURCES.txt
+[19.316s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs-5.0.5-py3.10.egg-info/top_level.txt
+[19.316s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs-5.0.5-py3.10.egg-info/PKG-INFO
+[19.317s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs
+[19.317s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/_aruco_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[19.317s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/_aruco_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[19.318s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/msg
+[19.318s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/msg/_marker_s.c
+[19.318s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/msg/_marker_array_s.c
+[19.319s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/msg/_marker_array.py
+[19.320s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/msg/_marker.py
+[19.320s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/msg/__init__.py
+[19.320s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/aruco_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[19.320s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/libaruco_msgs__rosidl_generator_py.so
+[19.323s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/__init__.py
+[19.323s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/aruco_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[19.323s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/aruco_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[19.323s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/_aruco_msgs_s.ep.rosidl_typesupport_c.c
+[19.433s] Listing '/home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs'...
+[19.433s] Compiling '/home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/__init__.py'...
+[19.433s] Listing '/home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/msg'...
+[19.433s] Compiling '/home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/msg/__init__.py'...
+[19.433s] Compiling '/home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/msg/_marker.py'...
+[19.433s] Compiling '/home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/msg/_marker_array.py'...
+[19.447s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/aruco_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[19.451s] -- Set runtime path of "/home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/aruco_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[19.451s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/aruco_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[19.451s] -- Set runtime path of "/home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/aruco_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[19.451s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/aruco_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[19.451s] -- Set runtime path of "/home/insider/xarm6_ws/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/aruco_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[19.452s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/lib/libaruco_msgs__rosidl_generator_py.so
+[19.453s] -- Set runtime path of "/home/insider/xarm6_ws/install/aruco_msgs/lib/libaruco_msgs__rosidl_generator_py.so" to ""
+[19.453s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/msg/Marker.idl
+[19.454s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/msg/MarkerArray.idl
+[19.454s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/msg/Marker.msg
+[19.455s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/msg/MarkerArray.msg
+[19.457s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/ament_index/resource_index/package_run_dependencies/aruco_msgs
+[19.457s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/ament_index/resource_index/parent_prefix_path/aruco_msgs
+[19.457s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/environment/ament_prefix_path.sh
+[19.457s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/environment/ament_prefix_path.dsv
+[19.457s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/environment/path.sh
+[19.457s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/environment/path.dsv
+[19.457s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/local_setup.bash
+[19.458s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/local_setup.sh
+[19.460s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/local_setup.zsh
+[19.460s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/local_setup.dsv
+[19.463s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/package.dsv
+[19.463s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/ament_index/resource_index/packages/aruco_msgs
+[19.463s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/export_aruco_msgs__rosidl_generator_cExport.cmake
+[19.463s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/export_aruco_msgs__rosidl_generator_cExport-noconfig.cmake
+[19.463s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/export_aruco_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[19.464s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/export_aruco_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[19.465s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/export_aruco_msgs__rosidl_generator_cppExport.cmake
+[19.465s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/export_aruco_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[19.465s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/export_aruco_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[19.465s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/aruco_msgs__rosidl_typesupport_introspection_cExport.cmake
+[19.467s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/aruco_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[19.467s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/aruco_msgs__rosidl_typesupport_cExport.cmake
+[19.467s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/aruco_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[19.468s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/aruco_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[19.468s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/aruco_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[19.471s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/aruco_msgs__rosidl_typesupport_cppExport.cmake
+[19.471s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/aruco_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[19.471s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/export_aruco_msgs__rosidl_generator_pyExport.cmake
+[19.471s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/export_aruco_msgs__rosidl_generator_pyExport-noconfig.cmake
+[19.472s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/rosidl_cmake-extras.cmake
+[19.472s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[19.472s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[19.473s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[19.474s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[19.475s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[19.475s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[19.475s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/aruco_msgsConfig.cmake
+[19.475s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/cmake/aruco_msgsConfig-version.cmake
+[19.476s] -- Installing: /home/insider/xarm6_ws/install/aruco_msgs/share/aruco_msgs/package.xml
+[19.486s] Invoked command in '/home/insider/xarm6_ws/build/aruco_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insider/manipulator_ws/install/fbot_arm:/home/insider/xarm6_ws/install/uf_ros_lib:/home/insider/interbotix_ws/install/interbotix_xs_modules:/home/insider/interbotix_ws/install/interbotix_perception_modules:/home/insider/interbotix_ws/install/interbotix_common_modules:/opt/ros/humble ROS_DOMAIN_ID=215 /usr/bin/cmake --install /home/insider/xarm6_ws/build/aruco_msgs

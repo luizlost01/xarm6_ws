@@ -1,0 +1,161 @@
+[0.024s] Invoking command in '/home/insider/xarm6_ws/build/xarm_gazebo': AMENT_PREFIX_PATH=/home/insider/xarm6_ws/install/xarm_controller:/home/insider/xarm6_ws/install/xarm_api:/home/insider/xarm6_ws/install/xarm_sdk:/home/insider/xarm6_ws/install/xarm_msgs:/home/insider/xarm6_ws/install/xarm_description:/home/insider/xarm6_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/insider/xarm6_ws/install/xarm_controller:/home/insider/xarm6_ws/install/xarm_api:/home/insider/xarm6_ws/install/xarm_sdk:/home/insider/xarm6_ws/install/xarm_msgs:/home/insider/xarm6_ws/install/xarm_description:/home/insider/interbotix_ws/install/interbotix_ros_xsarms_examples:/home/insider/interbotix_ws/install/interbotix_xsarm_moveit_interface:/home/insider/interbotix_ws/install/interbotix_moveit_interface:/home/insider/interbotix_ws/install/moveit_visual_tools:/home/insider/interbotix_ws/install/interbotix_ros_xsarms:/home/insider/interbotix_ws/install/interbotix_xsarm_moveit:/home/insider/interbotix_ws/install/interbotix_xsarm_sim:/home/insider/interbotix_ws/install/interbotix_xsarm_ros_control:/home/insider/interbotix_ws/install/interbotix_xsarm_puppet:/home/insider/interbotix_ws/install/interbotix_xsarm_perception:/home/insider/interbotix_ws/install/interbotix_xsarm_joy:/home/insider/interbotix_ws/install/interbotix_xsarm_gravity_compensation:/home/insider/interbotix_ws/install/interbotix_xsarm_dual:/home/insider/interbotix_ws/install/interbotix_xsarm_control:/home/insider/interbotix_ws/install/interbotix_xsarm_descriptions:/home/insider/interbotix_ws/install/interbotix_xs_toolbox:/home/insider/interbotix_ws/install/interbotix_xs_rviz:/home/insider/interbotix_ws/install/interbotix_ros_xseries:/home/insider/interbotix_ws/install/interbotix_xs_sdk:/home/insider/interbotix_ws/install/interbotix_xs_ros_control:/home/insider/interbotix_ws/install/interbotix_perception_toolbox:/home/insider/interbotix_ws/install/interbotix_common_toolbox:/home/insider/interbotix_ws/install/interbotix_gravity_compensation:/home/insider/interbotix_ws/install/interbotix_xs_msgs:/home/insider/interbotix_ws/install/interbotix_xs_driver:/home/insider/interbotix_ws/install/interbotix_tf_tools:/home/insider/interbotix_ws/install/interbotix_perception_pipelines:/home/insider/interbotix_ws/install/interbotix_perception_msgs:/home/insider/interbotix_ws/install/interbotix_moveit_interface_msgs:/home/insider/interbotix_ws/install/interbotix_common_sim:/home/insider/interbotix_ws/install/dynamixel_workbench_toolbox:/home/insider/interbotix_ws/install/interbotix_xs_modules:/home/insider/interbotix_ws/install/interbotix_perception_modules:/home/insider/interbotix_ws/install/interbotix_common_modules:/opt/ros/humble LD_LIBRARY_PATH=/home/insider/xarm6_ws/install/xarm_controller/lib:/home/insider/xarm6_ws/install/xarm_api/lib:/home/insider/xarm6_ws/install/xarm_sdk/lib:/home/insider/xarm6_ws/install/xarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/insider/xarm6_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/insider/xarm6_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/insider/xarm6_ws/src/xarm_ros2/xarm_gazebo -DCMAKE_INSTALL_PREFIX=/home/insider/xarm6_ws/install/xarm_gazebo
+[0.088s] -- The C compiler identification is GNU 11.4.0
+[0.148s] -- The CXX compiler identification is GNU 11.4.0
+[0.156s] -- Detecting C compiler ABI info
+[0.232s] -- Detecting C compiler ABI info - done
+[0.240s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.240s] -- Detecting C compile features
+[0.240s] -- Detecting C compile features - done
+[0.243s] -- Detecting CXX compiler ABI info
+[0.332s] -- Detecting CXX compiler ABI info - done
+[0.340s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.341s] -- Detecting CXX compile features
+[0.341s] -- Detecting CXX compile features - done
+[0.347s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.528s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.683s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.773s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.786s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.804s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.827s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.858s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.950s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.960s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.098s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.137s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.191s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.212s] -- Looking for pthread.h
+[1.291s] -- Looking for pthread.h - found
+[1.292s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.373s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.374s] -- Found Threads: TRUE  
+[1.452s] -- Found control_toolbox: 3.6.2 (/opt/ros/humble/share/control_toolbox/cmake)
+[1.803s] -- Found controller_manager: 2.52.0 (/opt/ros/humble/share/controller_manager/cmake)
+[1.858s] -- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)
+[1.881s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[1.882s] -- Checking for module 'bullet>=2.82'
+[1.900s] --   Found bullet, version 3.05
+[2.044s] -- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") 
+[2.110s] -- Found assimp: /usr/include (found version "5.2.0") 
+[2.141s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[2.196s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time 
+[2.216s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[2.231s] -- Looking for ignition-math6 -- found version 6.15.1
+[2.244s] -- Searching for dependencies of ignition-math6
+[2.247s] -- Looking for OGRE...
+[2.247s] -- OGRE_PREFIX_WATCH changed.
+[2.252s] -- Checking for module 'OGRE'
+[2.271s] --   Found OGRE, version 1.9.0
+[2.313s] -- Found Ogre Ghadamon (1.9.0)
+[2.327s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[2.336s] -- Looking for OGRE_Paging...
+[2.345s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[2.346s] -- Looking for OGRE_Terrain...
+[2.354s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[2.355s] -- Looking for OGRE_Property...
+[2.365s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[2.365s] -- Looking for OGRE_RTShaderSystem...
+[2.376s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[2.376s] -- Looking for OGRE_Volume...
+[2.384s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[2.384s] -- Looking for OGRE_Overlay...
+[2.396s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[2.645s] -- Looking for ignition-math6 -- found version 6.15.1
+[2.652s] -- Looking for ignition-transport8 -- found version 8.2.1
+[2.652s] -- Searching for dependencies of ignition-transport8
+[2.676s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[2.692s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[2.698s] -- Checking for module 'libzmq >= 4'
+[2.716s] --   Found libzmq , version 4.3.4
+[2.762s] -- Found ZeroMQ: TRUE (Required is at least version "4") 
+[2.769s] -- Checking for module 'uuid'
+[2.786s] --   Found uuid, version 2.37.2
+[2.831s] -- Found UUID: TRUE  
+[2.837s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[2.838s] -- Searching for dependencies of ignition-msgs5
+[2.861s] -- Looking for ignition-math6 -- found version 6.15.1
+[2.867s] -- Checking for module 'tinyxml2'
+[2.884s] --   Found tinyxml2, version 9.0.0
+[2.930s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[2.937s] -- Looking for ignition-common3 -- found version 3.14.0
+[2.937s] -- Searching for dependencies of ignition-common3
+[2.939s] -- Looking for dlfcn.h - found
+[2.940s] -- Looking for libdl - found
+[2.942s] -- Found DL: TRUE  
+[2.962s] -- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") 
+[2.963s] -- Searching for <ignition-common3> component [graphics]
+[2.969s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[2.970s] -- Searching for dependencies of ignition-common3-graphics
+[2.970s] -- Looking for ignition-math6 -- found version 6.15.1
+[2.979s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[2.979s] -- Searching for dependencies of ignition-fuel_tools4
+[3.092s] -- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  
+[3.107s] -- Checking for module 'jsoncpp'
+[3.130s] --   Found jsoncpp, version 1.9.5
+[3.184s] -- Found JSONCPP: TRUE  
+[3.192s] -- Checking for module 'libzip'
+[3.211s] --   Found libzip, version 1.7.3
+[3.253s] -- Found ZIP: TRUE  
+[3.254s] -- Looking for ignition-common3 -- found version 3.14.0
+[3.255s] -- Looking for ignition-math6 -- found version 6.15.1
+[3.256s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[3.265s] -- Gazebo version: 11.10
+[3.266s] -- Checking for module 'tbb'
+[3.284s] --   Found tbb, version 2021.5.0
+[3.334s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.479s] -- Added test 'copyright' to check source files copyright and LICENSE
+[3.481s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.482s] -- Configured cppcheck include dirs: /home/insider/xarm6_ws/src/xarm_ros2/xarm_gazebo/include
+[3.482s] -- Configured cppcheck exclude dirs and/or files: 
+[3.484s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[3.484s] -- Configured cpplint exclude dirs and/or files: 
+[3.485s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.487s] -- Added test 'lint_cmake' to check CMake code style
+[3.488s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[3.491s] -- Added test 'uncrustify' to check C / C++ code style
+[3.492s] -- Configured uncrustify additional arguments: 
+[3.493s] -- Added test 'xmllint' to check XML markup files
+[3.495s] -- Configuring done
+[3.530s] -- Generating done
+[3.536s] -- Build files have been written to: /home/insider/xarm6_ws/build/xarm_gazebo
+[3.555s] Invoked command in '/home/insider/xarm6_ws/build/xarm_gazebo' returned '0': AMENT_PREFIX_PATH=/home/insider/xarm6_ws/install/xarm_controller:/home/insider/xarm6_ws/install/xarm_api:/home/insider/xarm6_ws/install/xarm_sdk:/home/insider/xarm6_ws/install/xarm_msgs:/home/insider/xarm6_ws/install/xarm_description:/home/insider/xarm6_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/insider/xarm6_ws/install/xarm_controller:/home/insider/xarm6_ws/install/xarm_api:/home/insider/xarm6_ws/install/xarm_sdk:/home/insider/xarm6_ws/install/xarm_msgs:/home/insider/xarm6_ws/install/xarm_description:/home/insider/interbotix_ws/install/interbotix_ros_xsarms_examples:/home/insider/interbotix_ws/install/interbotix_xsarm_moveit_interface:/home/insider/interbotix_ws/install/interbotix_moveit_interface:/home/insider/interbotix_ws/install/moveit_visual_tools:/home/insider/interbotix_ws/install/interbotix_ros_xsarms:/home/insider/interbotix_ws/install/interbotix_xsarm_moveit:/home/insider/interbotix_ws/install/interbotix_xsarm_sim:/home/insider/interbotix_ws/install/interbotix_xsarm_ros_control:/home/insider/interbotix_ws/install/interbotix_xsarm_puppet:/home/insider/interbotix_ws/install/interbotix_xsarm_perception:/home/insider/interbotix_ws/install/interbotix_xsarm_joy:/home/insider/interbotix_ws/install/interbotix_xsarm_gravity_compensation:/home/insider/interbotix_ws/install/interbotix_xsarm_dual:/home/insider/interbotix_ws/install/interbotix_xsarm_control:/home/insider/interbotix_ws/install/interbotix_xsarm_descriptions:/home/insider/interbotix_ws/install/interbotix_xs_toolbox:/home/insider/interbotix_ws/install/interbotix_xs_rviz:/home/insider/interbotix_ws/install/interbotix_ros_xseries:/home/insider/interbotix_ws/install/interbotix_xs_sdk:/home/insider/interbotix_ws/install/interbotix_xs_ros_control:/home/insider/interbotix_ws/install/interbotix_perception_toolbox:/home/insider/interbotix_ws/install/interbotix_common_toolbox:/home/insider/interbotix_ws/install/interbotix_gravity_compensation:/home/insider/interbotix_ws/install/interbotix_xs_msgs:/home/insider/interbotix_ws/install/interbotix_xs_driver:/home/insider/interbotix_ws/install/interbotix_tf_tools:/home/insider/interbotix_ws/install/interbotix_perception_pipelines:/home/insider/interbotix_ws/install/interbotix_perception_msgs:/home/insider/interbotix_ws/install/interbotix_moveit_interface_msgs:/home/insider/interbotix_ws/install/interbotix_common_sim:/home/insider/interbotix_ws/install/dynamixel_workbench_toolbox:/home/insider/interbotix_ws/install/interbotix_xs_modules:/home/insider/interbotix_ws/install/interbotix_perception_modules:/home/insider/interbotix_ws/install/interbotix_common_modules:/opt/ros/humble LD_LIBRARY_PATH=/home/insider/xarm6_ws/install/xarm_controller/lib:/home/insider/xarm6_ws/install/xarm_api/lib:/home/insider/xarm6_ws/install/xarm_sdk/lib:/home/insider/xarm6_ws/install/xarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/insider/xarm6_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/insider/xarm6_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/insider/xarm6_ws/src/xarm_ros2/xarm_gazebo -DCMAKE_INSTALL_PREFIX=/home/insider/xarm6_ws/install/xarm_gazebo
+[3.556s] Invoking command in '/home/insider/xarm6_ws/build/xarm_gazebo': AMENT_PREFIX_PATH=/home/insider/xarm6_ws/install/xarm_controller:/home/insider/xarm6_ws/install/xarm_api:/home/insider/xarm6_ws/install/xarm_sdk:/home/insider/xarm6_ws/install/xarm_msgs:/home/insider/xarm6_ws/install/xarm_description:/home/insider/xarm6_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/insider/xarm6_ws/install/xarm_controller:/home/insider/xarm6_ws/install/xarm_api:/home/insider/xarm6_ws/install/xarm_sdk:/home/insider/xarm6_ws/install/xarm_msgs:/home/insider/xarm6_ws/install/xarm_description:/home/insider/interbotix_ws/install/interbotix_ros_xsarms_examples:/home/insider/interbotix_ws/install/interbotix_xsarm_moveit_interface:/home/insider/interbotix_ws/install/interbotix_moveit_interface:/home/insider/interbotix_ws/install/moveit_visual_tools:/home/insider/interbotix_ws/install/interbotix_ros_xsarms:/home/insider/interbotix_ws/install/interbotix_xsarm_moveit:/home/insider/interbotix_ws/install/interbotix_xsarm_sim:/home/insider/interbotix_ws/install/interbotix_xsarm_ros_control:/home/insider/interbotix_ws/install/interbotix_xsarm_puppet:/home/insider/interbotix_ws/install/interbotix_xsarm_perception:/home/insider/interbotix_ws/install/interbotix_xsarm_joy:/home/insider/interbotix_ws/install/interbotix_xsarm_gravity_compensation:/home/insider/interbotix_ws/install/interbotix_xsarm_dual:/home/insider/interbotix_ws/install/interbotix_xsarm_control:/home/insider/interbotix_ws/install/interbotix_xsarm_descriptions:/home/insider/interbotix_ws/install/interbotix_xs_toolbox:/home/insider/interbotix_ws/install/interbotix_xs_rviz:/home/insider/interbotix_ws/install/interbotix_ros_xseries:/home/insider/interbotix_ws/install/interbotix_xs_sdk:/home/insider/interbotix_ws/install/interbotix_xs_ros_control:/home/insider/interbotix_ws/install/interbotix_perception_toolbox:/home/insider/interbotix_ws/install/interbotix_common_toolbox:/home/insider/interbotix_ws/install/interbotix_gravity_compensation:/home/insider/interbotix_ws/install/interbotix_xs_msgs:/home/insider/interbotix_ws/install/interbotix_xs_driver:/home/insider/interbotix_ws/install/interbotix_tf_tools:/home/insider/interbotix_ws/install/interbotix_perception_pipelines:/home/insider/interbotix_ws/install/interbotix_perception_msgs:/home/insider/interbotix_ws/install/interbotix_moveit_interface_msgs:/home/insider/interbotix_ws/install/interbotix_common_sim:/home/insider/interbotix_ws/install/dynamixel_workbench_toolbox:/home/insider/interbotix_ws/install/interbotix_xs_modules:/home/insider/interbotix_ws/install/interbotix_perception_modules:/home/insider/interbotix_ws/install/interbotix_common_modules:/opt/ros/humble LD_LIBRARY_PATH=/home/insider/xarm6_ws/install/xarm_controller/lib:/home/insider/xarm6_ws/install/xarm_api/lib:/home/insider/xarm6_ws/install/xarm_sdk/lib:/home/insider/xarm6_ws/install/xarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/insider/xarm6_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/insider/xarm6_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/insider/xarm6_ws/build/xarm_gazebo -- -j4 -l4
+[3.621s] [ 50%] [32mBuilding CXX object CMakeFiles/gazebo_mimic_joint_plugin.dir/src/mimic_joint_plugin.cpp.o[0m
+[17.412s] [100%] [32m[1mLinking CXX shared library libgazebo_mimic_joint_plugin.so[0m
+[18.058s] [100%] Built target gazebo_mimic_joint_plugin
+[18.071s] Invoked command in '/home/insider/xarm6_ws/build/xarm_gazebo' returned '0': AMENT_PREFIX_PATH=/home/insider/xarm6_ws/install/xarm_controller:/home/insider/xarm6_ws/install/xarm_api:/home/insider/xarm6_ws/install/xarm_sdk:/home/insider/xarm6_ws/install/xarm_msgs:/home/insider/xarm6_ws/install/xarm_description:/home/insider/xarm6_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/insider/xarm6_ws/install/xarm_controller:/home/insider/xarm6_ws/install/xarm_api:/home/insider/xarm6_ws/install/xarm_sdk:/home/insider/xarm6_ws/install/xarm_msgs:/home/insider/xarm6_ws/install/xarm_description:/home/insider/interbotix_ws/install/interbotix_ros_xsarms_examples:/home/insider/interbotix_ws/install/interbotix_xsarm_moveit_interface:/home/insider/interbotix_ws/install/interbotix_moveit_interface:/home/insider/interbotix_ws/install/moveit_visual_tools:/home/insider/interbotix_ws/install/interbotix_ros_xsarms:/home/insider/interbotix_ws/install/interbotix_xsarm_moveit:/home/insider/interbotix_ws/install/interbotix_xsarm_sim:/home/insider/interbotix_ws/install/interbotix_xsarm_ros_control:/home/insider/interbotix_ws/install/interbotix_xsarm_puppet:/home/insider/interbotix_ws/install/interbotix_xsarm_perception:/home/insider/interbotix_ws/install/interbotix_xsarm_joy:/home/insider/interbotix_ws/install/interbotix_xsarm_gravity_compensation:/home/insider/interbotix_ws/install/interbotix_xsarm_dual:/home/insider/interbotix_ws/install/interbotix_xsarm_control:/home/insider/interbotix_ws/install/interbotix_xsarm_descriptions:/home/insider/interbotix_ws/install/interbotix_xs_toolbox:/home/insider/interbotix_ws/install/interbotix_xs_rviz:/home/insider/interbotix_ws/install/interbotix_ros_xseries:/home/insider/interbotix_ws/install/interbotix_xs_sdk:/home/insider/interbotix_ws/install/interbotix_xs_ros_control:/home/insider/interbotix_ws/install/interbotix_perception_toolbox:/home/insider/interbotix_ws/install/interbotix_common_toolbox:/home/insider/interbotix_ws/install/interbotix_gravity_compensation:/home/insider/interbotix_ws/install/interbotix_xs_msgs:/home/insider/interbotix_ws/install/interbotix_xs_driver:/home/insider/interbotix_ws/install/interbotix_tf_tools:/home/insider/interbotix_ws/install/interbotix_perception_pipelines:/home/insider/interbotix_ws/install/interbotix_perception_msgs:/home/insider/interbotix_ws/install/interbotix_moveit_interface_msgs:/home/insider/interbotix_ws/install/interbotix_common_sim:/home/insider/interbotix_ws/install/dynamixel_workbench_toolbox:/home/insider/interbotix_ws/install/interbotix_xs_modules:/home/insider/interbotix_ws/install/interbotix_perception_modules:/home/insider/interbotix_ws/install/interbotix_common_modules:/opt/ros/humble LD_LIBRARY_PATH=/home/insider/xarm6_ws/install/xarm_controller/lib:/home/insider/xarm6_ws/install/xarm_api/lib:/home/insider/xarm6_ws/install/xarm_sdk/lib:/home/insider/xarm6_ws/install/xarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/insider/xarm6_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/insider/xarm6_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/insider/xarm6_ws/build/xarm_gazebo -- -j4 -l4
+[18.073s] Invoking command in '/home/insider/xarm6_ws/build/xarm_gazebo': AMENT_PREFIX_PATH=/home/insider/xarm6_ws/install/xarm_controller:/home/insider/xarm6_ws/install/xarm_api:/home/insider/xarm6_ws/install/xarm_sdk:/home/insider/xarm6_ws/install/xarm_msgs:/home/insider/xarm6_ws/install/xarm_description:/home/insider/xarm6_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/insider/xarm6_ws/install/xarm_controller:/home/insider/xarm6_ws/install/xarm_api:/home/insider/xarm6_ws/install/xarm_sdk:/home/insider/xarm6_ws/install/xarm_msgs:/home/insider/xarm6_ws/install/xarm_description:/home/insider/interbotix_ws/install/interbotix_ros_xsarms_examples:/home/insider/interbotix_ws/install/interbotix_xsarm_moveit_interface:/home/insider/interbotix_ws/install/interbotix_moveit_interface:/home/insider/interbotix_ws/install/moveit_visual_tools:/home/insider/interbotix_ws/install/interbotix_ros_xsarms:/home/insider/interbotix_ws/install/interbotix_xsarm_moveit:/home/insider/interbotix_ws/install/interbotix_xsarm_sim:/home/insider/interbotix_ws/install/interbotix_xsarm_ros_control:/home/insider/interbotix_ws/install/interbotix_xsarm_puppet:/home/insider/interbotix_ws/install/interbotix_xsarm_perception:/home/insider/interbotix_ws/install/interbotix_xsarm_joy:/home/insider/interbotix_ws/install/interbotix_xsarm_gravity_compensation:/home/insider/interbotix_ws/install/interbotix_xsarm_dual:/home/insider/interbotix_ws/install/interbotix_xsarm_control:/home/insider/interbotix_ws/install/interbotix_xsarm_descriptions:/home/insider/interbotix_ws/install/interbotix_xs_toolbox:/home/insider/interbotix_ws/install/interbotix_xs_rviz:/home/insider/interbotix_ws/install/interbotix_ros_xseries:/home/insider/interbotix_ws/install/interbotix_xs_sdk:/home/insider/interbotix_ws/install/interbotix_xs_ros_control:/home/insider/interbotix_ws/install/interbotix_perception_toolbox:/home/insider/interbotix_ws/install/interbotix_common_toolbox:/home/insider/interbotix_ws/install/interbotix_gravity_compensation:/home/insider/interbotix_ws/install/interbotix_xs_msgs:/home/insider/interbotix_ws/install/interbotix_xs_driver:/home/insider/interbotix_ws/install/interbotix_tf_tools:/home/insider/interbotix_ws/install/interbotix_perception_pipelines:/home/insider/interbotix_ws/install/interbotix_perception_msgs:/home/insider/interbotix_ws/install/interbotix_moveit_interface_msgs:/home/insider/interbotix_ws/install/interbotix_common_sim:/home/insider/interbotix_ws/install/dynamixel_workbench_toolbox:/home/insider/interbotix_ws/install/interbotix_xs_modules:/home/insider/interbotix_ws/install/interbotix_perception_modules:/home/insider/interbotix_ws/install/interbotix_common_modules:/opt/ros/humble LD_LIBRARY_PATH=/home/insider/xarm6_ws/install/xarm_controller/lib:/home/insider/xarm6_ws/install/xarm_api/lib:/home/insider/xarm6_ws/install/xarm_sdk/lib:/home/insider/xarm6_ws/install/xarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/insider/xarm6_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/insider/xarm6_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/insider/xarm6_ws/build/xarm_gazebo
+[18.082s] -- Install configuration: ""
+[18.082s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/include
+[18.082s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/include/xarm_gazebo
+[18.082s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/include/xarm_gazebo/mimic_joint_plugin.h
+[18.082s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/lib/libgazebo_mimic_joint_plugin.so
+[18.084s] -- Set runtime path of "/home/insider/xarm6_ws/install/xarm_gazebo/lib/libgazebo_mimic_joint_plugin.so" to ""
+[18.084s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/xarm_gazebo//worlds
+[18.084s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/xarm_gazebo//worlds/table.world
+[18.084s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/xarm_gazebo//launch
+[18.084s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/xarm_gazebo//launch/_robot_beside_table_gazebo.launch.py
+[18.085s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/xarm_gazebo//launch/_robot_beside_table_ignition.launch.py
+[18.085s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/xarm_gazebo//launch/xarm5_beside_table_gazebo.launch.py
+[18.085s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/xarm_gazebo//launch/xarm7_beside_table_gazebo.launch.py
+[18.085s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/xarm_gazebo//launch/xarm6_beside_table_gazebo.launch.py
+[18.085s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/xarm_gazebo//launch/uf850_beside_table_gazebo.launch.py
+[18.085s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/xarm_gazebo//launch/_dual_robot_beside_table_gazebo.launch.py
+[18.085s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/xarm_gazebo//launch/lite6_beside_table_gazebo.launch.py
+[18.086s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/xarm_gazebo//launch/xarm7_mirror_beside_table_gazebo.launch.py
+[18.086s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/ament_index/resource_index/package_run_dependencies/xarm_gazebo
+[18.086s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/ament_index/resource_index/parent_prefix_path/xarm_gazebo
+[18.086s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/xarm_gazebo/environment/ament_prefix_path.sh
+[18.087s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/xarm_gazebo/environment/ament_prefix_path.dsv
+[18.087s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/xarm_gazebo/environment/path.sh
+[18.087s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/xarm_gazebo/environment/path.dsv
+[18.087s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/xarm_gazebo/local_setup.bash
+[18.087s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/xarm_gazebo/local_setup.sh
+[18.087s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/xarm_gazebo/local_setup.zsh
+[18.087s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/xarm_gazebo/local_setup.dsv
+[18.087s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/xarm_gazebo/package.dsv
+[18.087s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/ament_index/resource_index/packages/xarm_gazebo
+[18.087s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/xarm_gazebo/cmake/xarm_gazeboConfig.cmake
+[18.088s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/xarm_gazebo/cmake/xarm_gazeboConfig-version.cmake
+[18.088s] -- Installing: /home/insider/xarm6_ws/install/xarm_gazebo/share/xarm_gazebo/package.xml
+[18.090s] Invoked command in '/home/insider/xarm6_ws/build/xarm_gazebo' returned '0': AMENT_PREFIX_PATH=/home/insider/xarm6_ws/install/xarm_controller:/home/insider/xarm6_ws/install/xarm_api:/home/insider/xarm6_ws/install/xarm_sdk:/home/insider/xarm6_ws/install/xarm_msgs:/home/insider/xarm6_ws/install/xarm_description:/home/insider/xarm6_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/insider/xarm6_ws/install/xarm_controller:/home/insider/xarm6_ws/install/xarm_api:/home/insider/xarm6_ws/install/xarm_sdk:/home/insider/xarm6_ws/install/xarm_msgs:/home/insider/xarm6_ws/install/xarm_description:/home/insider/interbotix_ws/install/interbotix_ros_xsarms_examples:/home/insider/interbotix_ws/install/interbotix_xsarm_moveit_interface:/home/insider/interbotix_ws/install/interbotix_moveit_interface:/home/insider/interbotix_ws/install/moveit_visual_tools:/home/insider/interbotix_ws/install/interbotix_ros_xsarms:/home/insider/interbotix_ws/install/interbotix_xsarm_moveit:/home/insider/interbotix_ws/install/interbotix_xsarm_sim:/home/insider/interbotix_ws/install/interbotix_xsarm_ros_control:/home/insider/interbotix_ws/install/interbotix_xsarm_puppet:/home/insider/interbotix_ws/install/interbotix_xsarm_perception:/home/insider/interbotix_ws/install/interbotix_xsarm_joy:/home/insider/interbotix_ws/install/interbotix_xsarm_gravity_compensation:/home/insider/interbotix_ws/install/interbotix_xsarm_dual:/home/insider/interbotix_ws/install/interbotix_xsarm_control:/home/insider/interbotix_ws/install/interbotix_xsarm_descriptions:/home/insider/interbotix_ws/install/interbotix_xs_toolbox:/home/insider/interbotix_ws/install/interbotix_xs_rviz:/home/insider/interbotix_ws/install/interbotix_ros_xseries:/home/insider/interbotix_ws/install/interbotix_xs_sdk:/home/insider/interbotix_ws/install/interbotix_xs_ros_control:/home/insider/interbotix_ws/install/interbotix_perception_toolbox:/home/insider/interbotix_ws/install/interbotix_common_toolbox:/home/insider/interbotix_ws/install/interbotix_gravity_compensation:/home/insider/interbotix_ws/install/interbotix_xs_msgs:/home/insider/interbotix_ws/install/interbotix_xs_driver:/home/insider/interbotix_ws/install/interbotix_tf_tools:/home/insider/interbotix_ws/install/interbotix_perception_pipelines:/home/insider/interbotix_ws/install/interbotix_perception_msgs:/home/insider/interbotix_ws/install/interbotix_moveit_interface_msgs:/home/insider/interbotix_ws/install/interbotix_common_sim:/home/insider/interbotix_ws/install/dynamixel_workbench_toolbox:/home/insider/interbotix_ws/install/interbotix_xs_modules:/home/insider/interbotix_ws/install/interbotix_perception_modules:/home/insider/interbotix_ws/install/interbotix_common_modules:/opt/ros/humble LD_LIBRARY_PATH=/home/insider/xarm6_ws/install/xarm_controller/lib:/home/insider/xarm6_ws/install/xarm_api/lib:/home/insider/xarm6_ws/install/xarm_sdk/lib:/home/insider/xarm6_ws/install/xarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/insider/xarm6_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/insider/xarm6_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/insider/xarm6_ws/build/xarm_gazebo

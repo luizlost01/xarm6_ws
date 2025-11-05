@@ -1,0 +1,143 @@
+[0.008s] Invoking command in '/home/insider/xarm6_ws/build/realsense_gazebo_plugin': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insider/interbotix_ws/install/interbotix_xs_modules:/home/insider/interbotix_ws/install/interbotix_perception_modules:/home/insider/interbotix_ws/install/interbotix_common_modules:/opt/ros/humble /usr/bin/cmake /home/insider/xarm6_ws/src/xarm_ros2/thirdparty/realsense_gazebo_plugin -DCMAKE_INSTALL_PREFIX=/home/insider/xarm6_ws/install/realsense_gazebo_plugin
+[0.092s] -- The C compiler identification is GNU 11.4.0
+[0.156s] -- The CXX compiler identification is GNU 11.4.0
+[0.165s] -- Detecting C compiler ABI info
+[0.338s] -- Detecting C compiler ABI info - done
+[0.360s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.361s] -- Detecting C compile features
+[0.364s] -- Detecting C compile features - done
+[0.376s] -- Detecting CXX compiler ABI info
+[0.559s] -- Detecting CXX compiler ABI info - done
+[0.580s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.580s] -- Detecting CXX compile features
+[0.581s] -- Detecting CXX compile features - done
+[0.598s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.988s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.296s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[1.473s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.504s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.550s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.592s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.656s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.874s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.895s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.180s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.256s] -- Found FastRTPS: /opt/ros/foxy/include  
+[2.332s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.373s] -- Looking for pthread.h
+[2.528s] -- Looking for pthread.h - found
+[2.529s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.655s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.658s] -- Found Threads: TRUE  
+[2.886s] -- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)
+[2.934s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[2.935s] -- Checking for module 'bullet>=2.82'
+[2.973s] --   Found bullet, version 3.05
+[3.337s] -- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") 
+[3.478s] -- Found assimp: /usr/include (found version "5.2.0") 
+[3.600s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[3.765s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time 
+[3.840s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[3.865s] -- Looking for ignition-math6 -- found version 6.15.1
+[3.893s] -- Searching for dependencies of ignition-math6
+[3.900s] -- Looking for OGRE...
+[3.900s] -- OGRE_PREFIX_WATCH changed.
+[3.912s] -- Checking for module 'OGRE'
+[3.947s] --   Found OGRE, version 1.9.0
+[4.039s] -- Found Ogre Ghadamon (1.9.0)
+[4.074s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[4.099s] -- Looking for OGRE_Paging...
+[4.122s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[4.122s] -- Looking for OGRE_Terrain...
+[4.140s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[4.141s] -- Looking for OGRE_Property...
+[4.172s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[4.172s] -- Looking for OGRE_RTShaderSystem...
+[4.204s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[4.205s] -- Looking for OGRE_Volume...
+[4.238s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[4.238s] -- Looking for OGRE_Overlay...
+[4.271s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[4.989s] -- Looking for ignition-math6 -- found version 6.15.1
+[5.012s] -- Looking for ignition-transport8 -- found version 8.2.1
+[5.018s] -- Searching for dependencies of ignition-transport8
+[5.086s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[5.165s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[5.185s] -- Checking for module 'libzmq >= 4'
+[5.246s] --   Found libzmq , version 4.3.4
+[5.347s] -- Found ZeroMQ: TRUE (Required is at least version "4") 
+[5.359s] -- Checking for module 'uuid'
+[5.403s] --   Found uuid, version 2.37.2
+[5.506s] -- Found UUID: TRUE  
+[5.532s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[5.532s] -- Searching for dependencies of ignition-msgs5
+[5.586s] -- Looking for ignition-math6 -- found version 6.15.1
+[5.623s] -- Checking for module 'tinyxml2'
+[5.678s] --   Found tinyxml2, version 9.0.0
+[5.767s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[5.799s] -- Looking for ignition-common3 -- found version 3.14.0
+[5.800s] -- Searching for dependencies of ignition-common3
+[5.820s] -- Looking for dlfcn.h - found
+[5.820s] -- Looking for libdl - found
+[5.821s] -- Found DL: TRUE  
+[5.853s] -- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") 
+[5.854s] -- Searching for <ignition-common3> component [graphics]
+[5.881s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[5.881s] -- Searching for dependencies of ignition-common3-graphics
+[5.881s] -- Looking for ignition-math6 -- found version 6.15.1
+[5.899s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[5.900s] -- Searching for dependencies of ignition-fuel_tools4
+[6.160s] -- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  
+[6.195s] -- Checking for module 'jsoncpp'
+[6.252s] --   Found jsoncpp, version 1.9.5
+[6.338s] -- Found JSONCPP: TRUE  
+[6.356s] -- Checking for module 'libzip'
+[6.397s] --   Found libzip, version 1.7.3
+[6.490s] -- Found ZIP: TRUE  
+[6.495s] -- Looking for ignition-common3 -- found version 3.14.0
+[6.495s] -- Looking for ignition-math6 -- found version 6.15.1
+[6.496s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[6.517s] -- Gazebo version: 11.10
+[6.517s] -- Checking for module 'tbb'
+[6.557s] --   Found tbb, version 2021.5.0
+[6.710s] -- Found image_transport: 3.1.12 (/opt/ros/humble/share/image_transport/cmake)
+[7.020s] -- Found camera_info_manager: 3.1.12 (/opt/ros/humble/share/camera_info_manager/cmake)
+[7.193s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[7.342s] -- Configuring done
+[7.473s] -- Generating done
+[7.496s] -- Build files have been written to: /home/insider/xarm6_ws/build/realsense_gazebo_plugin
+[7.542s] Invoked command in '/home/insider/xarm6_ws/build/realsense_gazebo_plugin' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insider/interbotix_ws/install/interbotix_xs_modules:/home/insider/interbotix_ws/install/interbotix_perception_modules:/home/insider/interbotix_ws/install/interbotix_common_modules:/opt/ros/humble /usr/bin/cmake /home/insider/xarm6_ws/src/xarm_ros2/thirdparty/realsense_gazebo_plugin -DCMAKE_INSTALL_PREFIX=/home/insider/xarm6_ws/install/realsense_gazebo_plugin
+[7.551s] Invoking command in '/home/insider/xarm6_ws/build/realsense_gazebo_plugin': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insider/interbotix_ws/install/interbotix_xs_modules:/home/insider/interbotix_ws/install/interbotix_perception_modules:/home/insider/interbotix_ws/install/interbotix_common_modules:/opt/ros/humble /usr/bin/cmake --build /home/insider/xarm6_ws/build/realsense_gazebo_plugin -- -j4 -l4
+[7.696s] [ 33%] [32mBuilding CXX object CMakeFiles/realsense_gazebo_plugin.dir/src/RealSensePlugin.cpp.o[0m
+[7.722s] [ 66%] [32mBuilding CXX object CMakeFiles/realsense_gazebo_plugin.dir/src/gazebo_ros_realsense.cpp.o[0m
+[55.194s] [100%] [32m[1mLinking CXX shared library librealsense_gazebo_plugin.so[0m
+[57.951s] [100%] Built target realsense_gazebo_plugin
+[57.985s] Invoked command in '/home/insider/xarm6_ws/build/realsense_gazebo_plugin' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insider/interbotix_ws/install/interbotix_xs_modules:/home/insider/interbotix_ws/install/interbotix_perception_modules:/home/insider/interbotix_ws/install/interbotix_common_modules:/opt/ros/humble /usr/bin/cmake --build /home/insider/xarm6_ws/build/realsense_gazebo_plugin -- -j4 -l4
+[57.991s] Invoking command in '/home/insider/xarm6_ws/build/realsense_gazebo_plugin': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insider/interbotix_ws/install/interbotix_xs_modules:/home/insider/interbotix_ws/install/interbotix_perception_modules:/home/insider/interbotix_ws/install/interbotix_common_modules:/opt/ros/humble /usr/bin/cmake --install /home/insider/xarm6_ws/build/realsense_gazebo_plugin
+[58.009s] -- Install configuration: ""
+[58.013s] -- Installing: /home/insider/xarm6_ws/install/realsense_gazebo_plugin/lib/librealsense_gazebo_plugin.so
+[58.019s] -- Set runtime path of "/home/insider/xarm6_ws/install/realsense_gazebo_plugin/lib/librealsense_gazebo_plugin.so" to ""
+[58.019s] -- Installing: /home/insider/xarm6_ws/install/realsense_gazebo_plugin/include/
+[58.019s] -- Installing: /home/insider/xarm6_ws/install/realsense_gazebo_plugin/include//realsense_gazebo_plugin
+[58.019s] -- Installing: /home/insider/xarm6_ws/install/realsense_gazebo_plugin/include//realsense_gazebo_plugin/RealSensePlugin.h
+[58.019s] -- Installing: /home/insider/xarm6_ws/install/realsense_gazebo_plugin/include//realsense_gazebo_plugin/gazebo_ros_realsense.h
+[58.019s] -- Installing: /home/insider/xarm6_ws/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/environment/library_path.sh
+[58.019s] -- Installing: /home/insider/xarm6_ws/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/environment/library_path.dsv
+[58.019s] -- Installing: /home/insider/xarm6_ws/install/realsense_gazebo_plugin/share/ament_index/resource_index/package_run_dependencies/realsense_gazebo_plugin
+[58.020s] -- Installing: /home/insider/xarm6_ws/install/realsense_gazebo_plugin/share/ament_index/resource_index/parent_prefix_path/realsense_gazebo_plugin
+[58.020s] -- Installing: /home/insider/xarm6_ws/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/environment/ament_prefix_path.sh
+[58.020s] -- Installing: /home/insider/xarm6_ws/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/environment/ament_prefix_path.dsv
+[58.020s] -- Installing: /home/insider/xarm6_ws/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/environment/path.sh
+[58.021s] -- Installing: /home/insider/xarm6_ws/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/environment/path.dsv
+[58.021s] -- Installing: /home/insider/xarm6_ws/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/local_setup.bash
+[58.021s] -- Installing: /home/insider/xarm6_ws/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/local_setup.sh
+[58.021s] -- Installing: /home/insider/xarm6_ws/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/local_setup.zsh
+[58.021s] -- Installing: /home/insider/xarm6_ws/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/local_setup.dsv
+[58.022s] -- Installing: /home/insider/xarm6_ws/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/package.dsv
+[58.022s] -- Installing: /home/insider/xarm6_ws/install/realsense_gazebo_plugin/share/ament_index/resource_index/packages/realsense_gazebo_plugin
+[58.025s] -- Installing: /home/insider/xarm6_ws/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/cmake/ament_cmake_export_include_directories-extras.cmake
+[58.025s] -- Installing: /home/insider/xarm6_ws/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/cmake/ament_cmake_export_libraries-extras.cmake
+[58.026s] -- Installing: /home/insider/xarm6_ws/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/cmake/realsense_gazebo_pluginConfig.cmake
+[58.026s] -- Installing: /home/insider/xarm6_ws/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/cmake/realsense_gazebo_pluginConfig-version.cmake
+[58.026s] -- Installing: /home/insider/xarm6_ws/install/realsense_gazebo_plugin/share/realsense_gazebo_plugin/package.xml
+[58.036s] Invoked command in '/home/insider/xarm6_ws/build/realsense_gazebo_plugin' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/insider/interbotix_ws/install/interbotix_xs_modules:/home/insider/interbotix_ws/install/interbotix_perception_modules:/home/insider/interbotix_ws/install/interbotix_common_modules:/opt/ros/humble /usr/bin/cmake --install /home/insider/xarm6_ws/build/realsense_gazebo_plugin

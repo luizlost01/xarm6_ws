@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-76444091e064402af91d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "easy_handeye2_msgs__py",
+					"jsonFile" : "directory-easy_handeye2_msgs__py-d6df22ea38b45f5968d1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/insider/xarm6_ws/build/easy_handeye2_msgs/easy_handeye2_msgs__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "easy_handeye2_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_easy_handeye2_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_easy_handeye2_msgs_egg-3f4b8d7a53e0f75abc1f.json",
+					"name" : "ament_cmake_python_build_easy_handeye2_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_easy_handeye2_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_easy_handeye2_msgs-fd22b0ebddc633b9653b.json",
+					"name" : "ament_cmake_python_copy_easy_handeye2_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "easy_handeye2_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-easy_handeye2_msgs-2c364d85d831a680797f.json",
+					"name" : "easy_handeye2_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "easy_handeye2_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-easy_handeye2_msgs__cpp-d6dddada4c2799b65ed9.json",
+					"name" : "easy_handeye2_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "easy_handeye2_msgs__py::@47031c209cdf3b3113bc",
+					"jsonFile" : "target-easy_handeye2_msgs__py-627c9f0705d940511b1e.json",
+					"name" : "easy_handeye2_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "easy_handeye2_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-easy_handeye2_msgs__rosidl_generator_c-39c68947f6e20701dd54.json",
+					"name" : "easy_handeye2_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "easy_handeye2_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-easy_handeye2_msgs__rosidl_generator_py-280595cb26c4060056b4.json",
+					"name" : "easy_handeye2_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "easy_handeye2_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-easy_handeye2_msgs__rosidl_typesupport_c-aeb9d926329328595a18.json",
+					"name" : "easy_handeye2_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "easy_handeye2_msgs__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-easy_handeye2_msgs__rosidl_typesupport_c__pyext-1358622748b31132f1f0.json",
+					"name" : "easy_handeye2_msgs__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "easy_handeye2_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-easy_handeye2_msgs__rosidl_typesupport_cpp-eb300d51315334479381.json",
+					"name" : "easy_handeye2_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "easy_handeye2_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-easy_handeye2_msgs__rosidl_typesupport_fastrtps_c-dfd315cd96139c317b5d.json",
+					"name" : "easy_handeye2_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "easy_handeye2_msgs__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-easy_handeye2_msgs__rosidl_typesupport_fastrtps_c__pyext-c869d1a9fabea1b54cc3.json",
+					"name" : "easy_handeye2_msgs__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "easy_handeye2_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-easy_handeye2_msgs__rosidl_typesupport_fastrtps_cpp-b2eb4ced38a7f7238a62.json",
+					"name" : "easy_handeye2_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "easy_handeye2_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-easy_handeye2_msgs__rosidl_typesupport_introspection_c-0e87c2bc7eefe6b481ce.json",
+					"name" : "easy_handeye2_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "easy_handeye2_msgs__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-easy_handeye2_msgs__rosidl_typesupport_introspection_c__pyext-b9993021c01ad6dc7b33.json",
+					"name" : "easy_handeye2_msgs__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "easy_handeye2_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-easy_handeye2_msgs__rosidl_typesupport_introspection_cpp-cf0887e2c987c284a788.json",
+					"name" : "easy_handeye2_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "easy_handeye2_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-easy_handeye2_msgs_uninstall-694c64ec05e73eee9263.json",
+					"name" : "easy_handeye2_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-b3fbb7ccdbe01d72c0a9.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/insider/xarm6_ws/build/easy_handeye2_msgs",
+		"source" : "/home/insider/xarm6_ws/src/easy_handeye2/easy_handeye2_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}
